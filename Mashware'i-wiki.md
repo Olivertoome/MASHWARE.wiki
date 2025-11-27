@@ -4,7 +4,7 @@ Mashwere on veebileht, mis tutvustab kartulit mitmest erinevast vaatenurgast. Le
 
 Veebilehelt saab teada kartuli ajaloost, erinevatest sortidest, retseptidest ja kasutusvõimalustest, samuti põnevatest faktidest ja uudistest.
 
-Lisaks sisaldab leht lõbusat quiz’i, mille abil saad teada, milline kartul sina oled!
+Lisaks sisaldab leht lõbusat quiz’i, mille abil saad teada, milline kartul sa oled!
 
 # Tiimiliikmed ja tööjaotus
 
