@@ -14,4 +14,4 @@ Lisaks sisaldab leht lõbusat quiz’i, mille abil saad teada, milline kartul sa
 
 **Oliver Toome** – retseptid ja life hacks, GitHubi keskkonnna ja koodi haldamine
 
-Kõik tiimiliikmed kirjutasid oma lehtede jaoks HTML-i ja CSS-i. Iiris lõi CSS-i faili, mida rakendati kõigil lehtedel. Oliver vastutas JavaScripti funktsionaalsuse eest. Disain lepiti ühiselt kokku, planeerides selle Figma keskkonnas.
+Kõik tiimiliikmed kirjutasid oma lehtede jaoks HTML-i ja CSS-i. Iiris lõi CSS-i faili, mida rakendati kõigil lehtedel. Oliver vastutas JavaScripti funktsionaalsuse eest. Loore leidis lahendusi ühistele veebilehtede HTML-i erroritele. Disaini leppisime ühiselt kokku, planeerisime selle Figma keskkonnas.
