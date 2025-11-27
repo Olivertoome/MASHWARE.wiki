@@ -1,4 +1,4 @@
-# Mis on Mashwere?
+# Mis on Mashware?
 
 Mashwere on veebileht, mis tutvustab kartulit mitmest erinevast vaatenurgast. Lehe eesmärk on pakkuda meelelahutust ning jagada uusi ja huvitavaid teadmisi kartulitest.
 
