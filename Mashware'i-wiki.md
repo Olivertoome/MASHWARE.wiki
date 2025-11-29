@@ -1,6 +1,6 @@
 # Mis on Mashware?
 
-Mashwere on veebileht, mis tutvustab kartulit mitmest erinevast vaatenurgast. Lehe eesmärk on pakkuda meelelahutust ning jagada uusi ja huvitavaid teadmisi kartulitest.
+Mashware on veebileht, mis tutvustab kartulit mitmest erinevast vaatenurgast. Lehe eesmärk on pakkuda meelelahutust ning jagada uusi ja huvitavaid teadmisi kartulitest.
 
 Veebilehelt saab teada kartuli ajaloost, erinevatest sortidest, retseptidest ja kasutusvõimalustest, samuti põnevatest faktidest ja uudistest.
 
